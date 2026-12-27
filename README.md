@@ -4,6 +4,10 @@ GH0-RFK is a new companion for Star Wars: Knights of the Old Republic. He is a b
 
 He comes with a recruitment quest in Javyar's Cantina, his own questline, a spot on the Ebon Hawk, banter with the crew, comments as you travel, his own voice and lines that change with the ending you choose.
 
+[![Watch the trailer](trailer.jpg)](https://github.com/jryantomes/gh0-rfk-companion/blob/main/trailer.mp4)
+
+[Watch the trailer](https://github.com/jryantomes/gh0-rfk-companion/blob/main/trailer.mp4) (1:43). The full quality version is on the [releases page](https://github.com/jryantomes/gh0-rfk-companion/releases).
+
 This is a test build. It still carries developer debug scripts, and there will be bugs.
 
 ## Download
@@ -44,3 +48,5 @@ These games belong to their owners (Electronic Arts, BioWare, Lucasfilm, Obsidia
 * HoloPatcher by NickHugi and the PyKotor contributors, shipped unmodified under the GNU LGPL 3.0.
 * Kotor Patch Manager and Lane's KotOR Script Extender by their authors; the engine pack adds to them and does not change them.
 * GH0-RFK's voice was made with ElevenLabs.
+* HK-47's banter line is his original recording from KOTOR II.
+* The trailer was recorded in the game and uses KOTOR's own music.
