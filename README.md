@@ -4,9 +4,9 @@ GH0-RFK is a new companion for Star Wars: Knights of the Old Republic. He is a b
 
 He comes with a recruitment quest in Javyar's Cantina, his own questline, a spot on the Ebon Hawk, banter with the crew, comments as you travel, his own voice and lines that change with the ending you choose.
 
-[![Watch the trailer](trailer.jpg)](https://github.com/jryantomes/gh0-rfk-companion/blob/main/trailer.mp4)
+[![The GH0-RFK trailer](trailer.jpg)](https://github.com/jryantomes/gh0-rfk-companion/raw/main/trailer.mp4)
 
-[Watch the trailer](https://github.com/jryantomes/gh0-rfk-companion/blob/main/trailer.mp4) (1:43). The full quality version is on the [releases page](https://github.com/jryantomes/gh0-rfk-companion/releases).
+[Download the trailer](https://github.com/jryantomes/gh0-rfk-companion/raw/main/trailer.mp4) (1:43, 9 MB). The full quality version is on the [releases page](https://github.com/jryantomes/gh0-rfk-companion/releases).
 
 This is a test build. It still carries developer debug scripts, and there will be bugs.
 
